@@ -63,8 +63,9 @@ npx playwright show-report
 
 ## What I'd add next
 
-**Cart edge case coverage** — the current purchase flow test covers the happy path: add two items, go to cart, checkout. What isn't covered is cart state edge cases — for example, adding an item and then removing it before checkout to verify the cart correctly empties, or navigating away from the cart and coming back to confirm items persist. These aren't exotic scenarios; they're realistic user behaviour and worth having. They were a conscious scope cut to keep the suite focused on the core flow within the time available.
+**Cart edge case coverage** : the current purchase flow test covers the happy path: add two items, go to cart, checkout. 
+What isn't covered is cart state edge cases. For example, adding an item and then removing it before checkout to verify the cart correctly empties, or navigating away from the cart and coming back to confirm items is still there. This are the scope cut to keep the suite focused on the core flow within the time available.
 
 ## Notes
 
-Tests target the live public demo at https://www.saucedemo.com — no environment variables or secrets needed beyond the credentials provided in the assessment brief.
+Tests target the live public demo at https://www.saucedemo.com asthere's no environment variables or secrets needed beyond the credentials provided in the assessment brief.

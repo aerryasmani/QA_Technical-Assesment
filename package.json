@@ -1,0 +1,23 @@
+{
+  "name": "qa_technical-assesment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aerryasmani/QA_Technical-Assesment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/aerryasmani/QA_Technical-Assesment/issues"
+  },
+  "homepage": "https://github.com/aerryasmani/QA_Technical-Assesment#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.0.1"
+  }
+}

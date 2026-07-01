@@ -24,7 +24,6 @@ class InventoryPage {
     this.itemPrice = page.locator('[data-test="inventory-item-price"]');
     this.itemDesc = page.locator('[data-test="inventory-item-desc"]');
 
-    // Constants
     this.expectedTitle = 'Products';
   }
 
@@ -46,12 +45,6 @@ class InventoryPage {
     await this.sortDropdown.selectOption(option);
   }
 
-  /**
-   * Reads every item's name, price, and "Add to cart" button,
-   * then returns them sorted cheapest-first. Locates the button
-   * via the item's data-test id rather than a hardcoded name list,
-   * so the test still works if the catalog or item order changes.
-   */
   async getItemsSortedByPrice() {
     const count = await this.inventoryItems.count();
     const items = [];

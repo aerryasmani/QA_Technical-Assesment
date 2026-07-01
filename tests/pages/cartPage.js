@@ -25,7 +25,7 @@ class CartPage {
     return this.cartItems.count();
   }
 
-  /** Returns a cart row Locator for a given product name. */
+  /** Returns a cart row Locator for a product name. */
   getItemRow(productName) {
     return this.cartItems.filter({ has: this.page.locator('[data-test="inventory-item-name"]', { hasText: productName }) });
   }

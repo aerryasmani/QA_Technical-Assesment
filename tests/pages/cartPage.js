@@ -10,12 +10,6 @@ class CartPage {
     this.cartList = page.locator('[data-test="cart-list"]');
     this.cartItems = page.locator('[data-test="inventory-item"]');
 
-    // Per-item locators (scope with .nth()/.filter() against cartItems)
-    this.itemQuantity = page.locator('[data-test="item-quantity"]');
-    this.itemName = page.locator('[data-test="inventory-item-name"]');
-    this.itemDesc = page.locator('[data-test="inventory-item-desc"]');
-    this.itemPrice = page.locator('[data-test="inventory-item-price"]');
-
     // Footer locators
     this.continueShoppingButton = page.locator('[data-test="continue-shopping"]');
     this.checkoutButton = page.locator('[data-test="checkout"]');

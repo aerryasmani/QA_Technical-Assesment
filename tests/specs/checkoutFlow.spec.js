@@ -2,16 +2,7 @@ import { test, expect } from '@playwright/test';
 import { Auth } from '../pages/login.js';
 import { InventoryPage } from '../pages/inventoryPage.js';
 import { CartPage, CheckoutPage } from '../pages/cartPage.js';
-
-const VALID_USER = {
-  username: 'standard_user',
-  password: 'secret_sauce',
-};
-
-const INVALID_USER = {
-  username: 'standard_user',
-  password: 'wrong_password',
-};
+import { VALID_USER, INVALID_USER } from './fixtures.js';
 
 test.describe('SauceDemo | Auth | Login', () => {
 

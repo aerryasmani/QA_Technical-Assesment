@@ -20,9 +20,6 @@ class InventoryPage {
     // Inventory list locators
     this.inventoryList = page.locator('[data-test="inventory-list"]');
     this.inventoryItems = page.locator('[data-test="inventory-item"]');
-    this.itemName = page.locator('[data-test="inventory-item-name"]');
-    this.itemPrice = page.locator('[data-test="inventory-item-price"]');
-    this.itemDesc = page.locator('[data-test="inventory-item-desc"]');
 
     this.expectedTitle = 'Products';
   }

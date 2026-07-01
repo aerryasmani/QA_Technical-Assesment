@@ -8,4 +8,9 @@ const INVALID_USER = {
   password: 'wrong_password',
 };
 
-export { VALID_USER, INVALID_USER };
+const LOCKED_USER = {
+  username: 'locked_out_user',
+  password: 'secret_sauce',
+};
+
+export { VALID_USER, INVALID_USER, LOCKED_USER };

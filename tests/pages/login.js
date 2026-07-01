@@ -14,9 +14,7 @@ class Auth {
     this.loginButton = page.locator('[data-test="login-button"]');
 
     // Error state locators
-    this.errorMessageContainer = page.locator('.error-message-container');
     this.errorMessage = page.locator('.error-message-container [data-test="error"]');
-    this.errorCloseButton = page.locator('.error-button');
 
     // Post-login locators
     this.inventoryContainer = page.locator('.inventory_list');
